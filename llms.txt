@@ -1,6 +1,6 @@
 # 1zhixiaoxiaoliang · AI Profile
 
-> 先做一小块，看见效果，再决定下一步。 做游戏，也在长期练习怎么和 AI 一起把事情做成。偏爱直接、可验证的迭代；喜欢让玩家自己发现世界，而不是被任务列表牵着走。
+> 先看小样，定好方向再做到底。 我做独立游戏和互动作品。我来定创意、情感和最终效果，希望搭档敢提不同意见，也能把说好的事做完、测好。
 > 给 AI 协作者的公开档案：先读 AI_PROFILE.md；需要结构化数据时读 profile.json。最新用户要求优先于本档案。
 
 ## Core
@@ -16,6 +16,6 @@
 - [墨刃在线试玩](https://1zhixiaoxiaoliang.github.io/moran/): 当前公开可玩项目。
 
 ## Freshness
-- 内容最后更新：2027-01-01T09:46:42Z
+- 内容最后更新：2027-01-01T10:20:48Z
 - 公开 GitHub 动态：GitHub Actions 每小时同步；网页实时读取 GitHub public events。
 - README / AI_PROFILE.md / index.html are generated from profile.json.

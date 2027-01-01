@@ -1,6 +1,6 @@
 {
   "source": "GitHub REST API",
-  "fetched_at": "2027-01-01T10:03:03Z",
+  "fetched_at": "2027-01-01T10:22:13Z",
   "user": {
     "login": "1zhixiaoxiaoliang",
     "name": null,
@@ -25,9 +25,9 @@
       "open_issues_count": 0,
       "fork": false,
       "archived": false,
-      "has_pages": false,
+      "has_pages": true,
       "created_at": "2027-01-01T09:59:37Z",
-      "pushed_at": "2027-01-01T10:02:51Z",
+      "pushed_at": "2027-01-01T10:22:06Z",
       "license": null
     },
     {
