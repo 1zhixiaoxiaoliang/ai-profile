@@ -1,18 +1,35 @@
 {
   "source": "GitHub REST API",
-  "fetched_at": "2027-01-01T09:53:16Z",
+  "fetched_at": "2027-01-01T10:03:03Z",
   "user": {
     "login": "1zhixiaoxiaoliang",
     "name": null,
     "bio": null,
     "html_url": "https://github.com/1zhixiaoxiaoliang",
-    "public_repos": 1,
+    "public_repos": 2,
     "followers": 0,
     "following": 0,
     "created_at": "2026-12-14T15:36:48Z",
     "updated_at": "2026-12-14T15:37:25Z"
   },
   "repos": [
+    {
+      "name": "ai-profile",
+      "description": "公开的 AI 个人档案：创作习惯、做事风格与做过的事。每小时自动同步 GitHub 公开动态，方便下一位 AI 协作者快速了解我。",
+      "html_url": "https://github.com/1zhixiaoxiaoliang/ai-profile",
+      "homepage": "",
+      "language": "CSS",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "fork": false,
+      "archived": false,
+      "has_pages": false,
+      "created_at": "2027-01-01T09:59:37Z",
+      "pushed_at": "2027-01-01T10:02:51Z",
+      "license": null
+    },
     {
       "name": "moran",
       "description": null,
