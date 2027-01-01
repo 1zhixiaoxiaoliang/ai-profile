@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>1zhixiaoxiaoliang · AI 个人档案</title>
+  <meta name="description" content="1zhixiaoxiaoliang 的公开 AI 个人档案：创作习惯、做事风格、项目与时间线。先做一小块，看见效果，再决定下一步。">
+  <meta name="theme-color" content="#0b1411">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="1zhixiaoxiaoliang">
+  <link rel="canonical" href="https://1zhixiaoxiaoliang.github.io/ai-profile/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b9472b'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23f5ead7'%3E档%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="text/markdown" href="AI_PROFILE.md" title="AI 速读版">
+  <link rel="alternate" type="application/json" href="profile.json" title="结构化档案">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/json" id="profile-data">{"schema_version":"1.0","updated_at":"2027-01-01T09:46:42Z","identity":{"handle":"1zhixiaoxiaoliang","display_name":"1zhixiaoxiaoliang","title":"独立游戏创作者 · 持续迭代型产品实践者","tagline":"先做一小块，看见效果，再决定下一步。","summary":"做游戏，也在长期练习怎么和 AI 一起把事情做成。偏爱直接、可验证的迭代；喜欢让玩家自己发现世界，而不是被任务列表牵着走。","primary_language":"zh-CN","keywords":["独立游戏","Godot","HTML5","AI 协作","玩家自主","快速迭代","视觉优先"],"public_github":"https://github.com/1zhixiaoxiaoliang","scope_note":"本档案根据公开仓库、设计文档和 AI 协作记录整理，只包含适合公开的协作信息；不包含真实姓名、住址、学校或单位等私人身份资料。还在补充中，未确认的信息会标为待确认。"},"links":{"site":"https://1zhixiaoxiaoliang.github.io/ai-profile/","repo":"https://github.com/1zhixiaoxiaoliang/ai-profile","ai_profile":"https://1zhixiaoxiaoliang.github.io/ai-profile/AI_PROFILE.md","ai_profile_raw":"https://raw.githubusercontent.com/1zhixiaoxiaoliang/ai-profile/main/AI_PROFILE.md","profile_raw":"https://raw.githubusercontent.com/1zhixiaoxiaoliang/ai-profile/main/profile.json","llms":"https://1zhixiaoxiaoliang.github.io/ai-profile/llms.txt","github":"https://github.com/1zhixiaoxiaoliang"},"status_labels":{"live":"已上线","active":"进行中","maintained":"持续使用","paused":"暂缓","archived":"已归档","done":"已完成","ongoing":"进行中","planned":"规划中"},"quick_read":["用简体中文沟通，结论先行；别铺陈太长。","先给一个小样或可对比的预览，确认方向后再扩大；对时间和费用敏感。","最新明确要求优先于旧计划；规划不等于已实装，不要把想法说成已完成。","创作上重视玩家自主：没有强制主线，任务由主动交互触发，未触发时不显示。","视觉和手感优先；路线走不通就换素材或方法，不要死磕旧方案。"],"communication":["用简体中文交流，结论先行。能一句话说清的，不要铺成三段。","长上下文里，先对齐当前目标、最新要求和红线，再动手；不要自动沿用已经废弃的旧方案。","需要澄清时只问最关键的问题；能从上下文确认就直接推进。给方案时最好 2–3 个，并明确推荐一个。","把“已确认 / 推断 / 未定”分开说；不要编造用户没说过的动机，也不要把推测当事实。","完成时给可验收的结果：链接、截图、预览、文件或明确的测试结果。","状态透明：能做、不能做、做到哪一步、什么还没验证，直接说。","不要每轮都附长篇报告或整段交接；需要时再展开。"],"creative_habits":[{"id":"H01","title":"先小样，后扩展","summary":"先看到一小块真实效果，再决定下一步。先跑一张图、一个素体、一个角色或一个小功能，确认方向后才扩大范围。","how_to_apply":"第一轮尽量压到当天能看完、能判断的大小；先交付可看或可运行的小样，再逐步加料。","keywords":["小步快跑","可验证","先看效果"]},{"id":"H02","title":"用眼睛做决定","summary":"视觉任务里更相信直接看到的对比：先跑图看方向，再收敛到三视图、素体、白模和最终资产。愿意快速试不同画风，但最后以当前选定的参考为准。","how_to_apply":"讲十句不如给一张图、一个 GIF 或一个能打开的链接；选项要并排，差异要看得见。","keywords":["视觉优先","对比","参考图驱动"]},{"id":"H03","title":"方向不对就换路","summary":"一个办法连续调不出想要的效果，就换素材、换流程或换引擎。2D 主角手工调了很多轮仍不满意，后来转向 Godot 3D；角色参考不合适也会马上重跑。不会为了沉没成本死磕旧方案。","how_to_apply":"别无限微调同一套坏素材；先判断是不是路线或输入素材本身不行，尽早给出替代做法。","keywords":["及时换路","不迷信旧方案","反沉没成本"]},{"id":"H04","title":"玩家自由高于任务清单","summary":"不喜欢强制主线、满屏自动追踪和手把手教学。更希望玩家主动交互、探索或选择才触发任务；没触发时任务不显示，触发后也可以不做。","how_to_apply":"设计引导和任务时先想“玩家可不可以不按这个走”；不要擅自加强制剧情或常驻任务箭头。","keywords":["自主触发","无强制主线","可选"]},{"id":"H05","title":"旧积累要留，呈现可以重做","summary":"经常先问能不能在原基础上改，而不是全部重开。换名字、换画风或换引擎时，可以保留旧玩法、数值、文档和经验，但表现层要敢重做。","how_to_apply":"先盘点哪些内容值得迁移；不要用旧技术限制新方向，也不要为了新外观把旧内容全丢掉。","keywords":["内容复用","敢于重做","改名不心疼"]},{"id":"H06","title":"手感、氛围、爽点都算数","summary":"关心真正玩起来、看起来的感觉：动作反馈、刀光、音效、节奏、画面冲击、探索的惊喜。数值和系统最终是为体验服务。","how_to_apply":"除了正确，还要让结果“有感觉”；重要效果值得花时间打磨，能对比的预览比空泛形容有用。","keywords":["游戏体验","打击感","氛围","打磨"]}],"working_style":[{"id":"W01","title":"动手优先，别只给建议","summary":"更想看到做出来：改好文件，给链接、截图或预览，或者直接给出下一步可执行的命令。"},{"id":"W02","title":"结果导向，小步推进","summary":"一次聚焦一个目标；先跑通最小闭环，再扩展。对时间和费用敏感，不喜欢第一轮铺得太大或任务拖太久。"},{"id":"W03","title":"最新要求优先，旧方案可被推翻","summary":"上下文一长，可能有些“以前说过”的偏好已经过期。以最新明确指令为准；看到冲突要指出来并更新记录。"},{"id":"W04","title":"改前有基线，做完要验证","summary":"功能改动要回归测试，视觉任务要小样或截图，发布要回查线上；不能只凭“应该没问题”。"},{"id":"W05","title":"保护已经好用的东西","summary":"没被要求改的内容尽量不要动；不要顺手打破存档、线上版本、可玩性或已确认的成果。"},{"id":"W06","title":"靠交接延续，不靠记性","summary":"长期任务会维护交接文档、经验库和最新状态。接手先读最新，收尾把变化和踩过的坑写下来。"},{"id":"W07","title":"做不到就直说，别糊弄","summary":"更愿意听到明确的能力边界和替代路线，不喜欢含糊承诺、绕圈或假装听懂。"}],"creative_principles":{"title":"做游戏时反复回到的判断","note":"这是长期设计偏好的摘要，不代表每一项都已经在游戏里实装；具体以项目当前状态为准。","items":["自由优先：没有强制主线，玩家可以自己探索、自己决定要不要参与。","交互有回应：门、灯、灶、井、树、箱子、机关等环境物件都尽量有合理反馈，而不是纯摆设。","选择算数：关键选择有真实后果，做了就不要随便撤销或重来。","实力代替等级墙：区域不靠等级上锁；核心入口常驻，强敌用危险或提示自然劝退。","小步试运行：新机制先在可控制的小范围验证，再扩大世界和内容。","核心内容可以晚遇到，但不该永久错过；隐藏内容可以错过。","做到哪开放到哪；未开放区域用雾、虚化或异常边界表达。"]},"collaboration_protocol":["开始前先读 AI_PROFILE.md；需要结构化细节再读 profile.json；若用户提供了更新的交接或指令，以最新为准。","先用 1–2 行复述“目标 + 硬约束”，然后马上开始最小下一步；不要重复问已经说清的事。","做视觉：先出小样或参考图；做功能：先给可运行的最小版本；做资料：先给可直接复制的成品。","发现计划与现状冲突，或某个要求已被后来的要求覆盖时，明确说出来，不要在旧方案上硬做。","做完后简短说明：改了什么、怎么验收、下一步最小动作。","需要记录长期偏好时，更新这份档案或项目的交接、经验库，而不是只留在本轮对话里。"],"avoid":["不要把规划、草案或设想说成已经做完；没验证就别说通过。","不要擅自扩大范围、改玩法、改数值或动没让你动的旧功能。","不要沿用旧副本或过期文档当当前事实。","不要反复让用户重述已经明确的要求；理解错了先短句纠正，再继续。","不要回退到已被否决的方向；画风、角色和规则以最新确认版本为准。","不要公开真实姓名、住址、学校或单位、联系方式等私人信息；本档案只写公开协作信息。","不要长篇空话、堆营销词，或每轮自动塞整段交接。"],"projects":[{"id":"moran","name":"墨刃","kind":"2D 水墨动作游戏 · 已上线","status":"live","featured":true,"period":"2026.12 —","summary":"HTML5 Canvas 单机动作游戏。水墨国风、俯视角，手机浏览器也能玩；在村外斩妖、回村休整、刷装备，挑战三阶段千年树妖。","highlights":["迭代到 v2.32：三阶段树妖、闪避与回击、守村人试炼、三门主动技能。","六阶装备 + 五色品质、背包、强化/升阶/打造/融合、货郎与锻造师。","雾竹林隐藏线、狐面剑客、妖域三子区与动态凶潮。","移动端兜底、离线单文件、可选语音配音。"],"tech":["HTML5 Canvas","原生 JavaScript","Web Audio","GitHub Pages"],"links":[{"label":"在线试玩","url":"https://1zhixiaoxiaoliang.github.io/moran/","primary":true},{"label":"GitHub 仓库","url":"https://github.com/1zhixiaoxiaoliang/moran"}],"notes":"长期项目。已知最新版本为 v2.32（2026-12-21）。后续优化要保护存档与线上版本，改动前先建基线，改完回归验证。"},{"id":"wuming-xingzhe","name":"无名行者","kind":"Godot 4.8 · 3D 动作游戏前期","status":"active","featured":true,"period":"2026.12 —","summary":"从《墨刃》延伸出的真 3D 重制 / 新作方向。使用 Godot 4.8，第三人称 3D；当前还在角色设定和素体、白模准备阶段，没有可玩版本。","highlights":["对外名称在 2026-12-24 定为《无名行者》。","首版不做强制主动剧情：开局只显示操作提示；任务由玩家主动交互触发，触发前不显示，触发后可忽略。","暂时不设职业和转职，先做男女通用未转职行者；先做主角素体，再考虑服装、怪物与 Boss。","角色画风与参考仍在迭代：从朴素行者转向暗黑写实参考，又收紧为正常人类素体；以最新要求为准。"],"tech":["Godot 4.8","3D","第三人称动作"],"links":[],"notes":"不要把它当成已实装项目：截至本档案更新，只有设计、清单与跑图提示词，没有 Godot 工程或可玩版本。3D 版是否完整沿用旧版全部系统与数值，还未逐项确认。"},{"id":"stardust-hero","name":"星尘勇者","kind":"2D 俯视角动作冒险原型","status":"archived","featured":false,"period":"2026.12","summary":"早期 HTML5 Canvas 原型：收集三块星辰碎片、打怪、解封传送门。后来由《墨刃》取代，暂时搁置。","highlights":["零依赖、纯 Canvas 的俯视角动作冒险原型。","寻找碎片、打 Boss、结算与重生等基础循环。"],"tech":["HTML5 Canvas","原生 JavaScript"],"links":[],"notes":"只作历史参考，不是当前主线；不要在其上继续迭代或改动。"},{"id":"ai-collaboration","name":"墨刃优化师 · AI 协作流程","kind":"AI 协作方法 / 交接与经验库","status":"maintained","featured":false,"period":"2026.12 —","summary":"为长期游戏迭代建立的 AI 角色、经验库、交接文档和检查清单：记录偏好、实测路径与踩坑，让新会话快速接手。","highlights":["先读最新交接与经验库，再做小步修改；改完回归测试、发布并回查。","单独记录用户偏好、不可破坏的约束和已经验证的事实。"],"tech":["AI collaboration","Handoff docs","Experience base"],"links":[],"notes":"这是“和 AI 一起做项目”的工作方式，不是一个公开软件产品。"}],"current_focus":[{"project_id":"wuming-xingzhe","title":"《无名行者》：先把主角素体跑对","summary":"当前只优先处理主角：不设职业，先做男女通用未转职角色的素体 / 白模方向；小怪、Boss、NPC 先不改。","next_step":"先看到满意的基础素体，再往上做角色特征、服装、绑定与动作。","updated":"2026-12-25"},{"project_id":"moran","title":"《墨刃》：线上版保留","summary":"2D 版目前保留线上可玩，已知最新为 v2.32；没有新的明确要求时不继续加功能，也不回退主角 2D 骨骼动画。","next_step":"等待新的明确优化或发布要求；任何改动先回归测试再上线。","updated":"2026-12-25"}],"timeline":[{"id":"2027-01-01-ai-profile","date":"2027-01-01","title":"AI 个人档案上线","summary":"建立公开的 AI 可读个人档案：网页、AI_PROFILE.md、profile.json，以及每小时自动同步公开 GitHub 动态的流程。","status":"done","project_ids":["ai-collaboration"],"tags":["AI 协作","个人档案"],"source":"本仓库"},{"id":"2026-12-25-character-base-first","date":"2026-12-25","title":"角色探索：先跑素体，别急着做完整角色","summary":"试跑角色参考后，明确否决龙女形态的女主，改为正常人类；随后把第一优先收紧为男女基础素体参考，先定人体比例和体态，再谈发型、服装和特征。","status":"ongoing","project_ids":["wuming-xingzhe"],"tags":["角色设计","素体","提示词"],"source":"协作对话"},{"id":"2026-12-24-wuming-xingzhe-direction","date":"2026-12-24","title":"《无名行者》定名，3D 路线与任务原则收口","summary":"对外游戏名定为《无名行者》；明确不再沿用 2D 版开局自动给出的三段主线：开局只显示操作提示，任务由玩家主动交互触发，触发前不显示、触发后可忽略；暂时不设职业，先做主角，小怪、Boss、NPC 缓做。","status":"done","project_ids":["wuming-xingzhe"],"tags":["3D","Godot","无强制主线","自主触发"],"source":"协作对话 + 模型清单"},{"id":"2026-12-21-moran-v232","date":"2026-12-21","title":"《墨刃》v2.32：打击感与音频加厚","summary":"新增命中闪烁、冲击环、星芒与碎芒；刀光沿真刀刀尖轨迹；音频加入压缩、随机音高、声像与战斗 / 平静两套 BGM。为已知最新线上版本。","status":"done","project_ids":["moran"],"tags":["v2.32","特效","音频"],"source":"公开仓库 + 交接记录"},{"id":"2026-12-18-protagonist-rig","date":"2026-12-18","title":"《墨刃》主角 2D 骨骼动画连续迭代","summary":"围绕握刀手、左右手、肘部自然弯曲和刀尖朝向做了多轮修改；最终仍不满意，停止继续磨 2D 骨骼，为后来转向 3D 埋下伏笔。","status":"paused","project_ids":["moran"],"tags":["2D 骨骼","主角","暂停"],"source":"交接记录"},{"id":"2026-12-17-systems-and-numbers","date":"2026-12-17","title":"《墨刃》系统扩展：数值表 v3、装备等阶与锻造","summary":"长期数值表 v3 落地：装备六阶、五色品质、自由属性点、材料与精铁、升阶和锻造师；前后还上线了妖域三子区、新怪与新 Boss。","status":"done","project_ids":["moran"],"tags":["数值","装备","妖域","锻造"],"source":"公开仓库 + 设计文档"},{"id":"2026-12-16-hidden-bamboo","date":"2026-12-16","title":"《墨刃》雾竹林隐藏线 v2.18 与界面图标更新","summary":"新增雾竹林区域、狐影、隐藏 Boss 狐面剑客与隐藏任务「雾竹剑影」；同时更新并去白底了一批界面图标。","status":"done","project_ids":["moran"],"tags":["v2.18","隐藏任务","UI"],"source":"公开仓库 + 设计文档"},{"id":"2026-12-15-long-term-design","date":"2026-12-15","title":"写下长期设计蓝图：开放世界、共享世界与触发式任务","summary":"形成长期设计大纲与规划：自由探索、无强制主线、选择算数、2D 版继续验证机制，未来 3D 共享世界。多数为规划，后来仅部分落地。","status":"planned","project_ids":["moran","wuming-xingzhe"],"tags":["设计规划","开放世界","触发式任务"],"source":"设计大纲与交接记录"},{"id":"2026-12-14-moran-launch","date":"2026-12-14","title":"《墨刃》上线，GitHub 账号启用","summary":"以 HTML5 Canvas 打造的水墨动作游戏上线，公开仓库 moran 建立。早期另有《星尘勇者》原型，后被《墨刃》取代。","status":"done","project_ids":["moran","stardust-hero"],"tags":["起点","上线"],"source":"公开 GitHub 仓库"}],"open_questions":["《无名行者》的最终角色形象尚未定稿；当前先跑男女基础素体。","3D 版是否完整沿用《墨刃》的全部系统、数值和设定，尚未逐项确认。","《无名行者》是否真的走写实 3D、以及未来是否上线或联网，未定；当前先解决素体。","主角和其他角色、地名尚未定名；游戏名已定《无名行者》。"],"sources":[{"label":"公开 GitHub 仓库与 API","url":"https://github.com/1zhixiaoxiaoliang","note":"项目状态与公开动态；github_snapshot.json 自动同步。"},{"label":"《墨刃》设计文档与交接记录","note":"用于提炼工作方式、设计原则及已发生事项；只公开摘要，不包含私人信息。"},{"label":"与用户的协作对话（2026-12-24 – 2026-12-25）","note":"用于整理《无名行者》的当前方向与协作偏好。"}],"maintenance":{"source_of_truth":"profile.json","manual_update":"编辑 profile.json，或运行 python update_profile.py；然后运行 python build_profile.py。不要手改自动生成的文件。","auto_sync":"GitHub Actions 每小时运行 sync_github.py 同步公开仓库和事件；网页打开时也会实时读取 GitHub public events。","rules":["只写用户明确确认或可以公开验证的事实；推测写明“推测”。","添加做过的事时，使用 ISO 日期（YYYY-MM-DD）和以下状态之一：done / ongoing / planned / paused / archived。","已完成和规划中必须分开；过期信息更新或归档，不要偷偷删除。","不要写入真实姓名、住址、学校或单位、联系方式、凭证等私人或敏感信息。"]}}</script>
+  <script type="application/json" id="github-snapshot">{"source":"GitHub REST API","fetched_at":"2027-01-01T09:53:16Z","user":{"login":"1zhixiaoxiaoliang","name":null,"bio":null,"html_url":"https://github.com/1zhixiaoxiaoliang","public_repos":1,"followers":0,"following":0,"created_at":"2026-12-14T15:36:48Z","updated_at":"2026-12-14T15:37:25Z"},"repos":[{"name":"moran","description":null,"html_url":"https://github.com/1zhixiaoxiaoliang/moran","homepage":"","language":"HTML","topics":[],"stargazers_count":0,"forks_count":0,"open_issues_count":0,"fork":false,"archived":false,"has_pages":true,"created_at":"2026-12-14T15:41:05Z","pushed_at":"2026-12-21T15:45:29Z","license":null}],"events":[{"id":"30740854887","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T12:08:36Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30551078171","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T11:57:09Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30674162014","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T11:38:42Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30672610128","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T10:44:08Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30593928360","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T10:30:03Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30664138413","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T10:07:44Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30536300054","type":"PushEvent","type_label":"提交","created_at":"2026-12-18T09:54:56Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30606960641","type":"PushEvent","type_label":"提交","created_at":"2026-12-17T16:35:47Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30532047119","type":"PushEvent","type_label":"提交","created_at":"2026-12-17T14:51:24Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30491518991","type":"PushEvent","type_label":"提交","created_at":"2026-12-17T09:19:15Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30437824978","type":"PushEvent","type_label":"提交","created_at":"2026-12-17T06:48:02Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30427753049","type":"PushEvent","type_label":"提交","created_at":"2026-12-17T05:16:37Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30397790934","type":"PushEvent","type_label":"提交","created_at":"2026-12-16T14:16:04Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30485699440","type":"PushEvent","type_label":"提交","created_at":"2026-12-16T11:35:26Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"},{"id":"30364100723","type":"PushEvent","type_label":"提交","created_at":"2026-12-15T05:52:12Z","repo_name":"1zhixiaoxiaoliang/moran","repo_url":"https://github.com/1zhixiaoxiaoliang/moran","summary":"推送到 main（1zhixiaoxiaoliang/moran）","url":"https://github.com/1zhixiaoxiaoliang/moran"}]}</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="topbar-shell" id="topbar-shell">
+    <div class="topbar wrap">
+      <a class="brand" href="#top" aria-label="AI 个人档案，回到顶部">
+        <span class="brand-seal" aria-hidden="true">档</span>
+        <span class="brand-text">
+          <b>AI 个人档案</b>
+          <small>1zhixiaoxiaoliang</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="档案目录">
+        <a href="#read">先读</a>
+        <a href="#habits">创作习惯</a>
+        <a href="#work">做事风格</a>
+        <a href="#projects">做过的事</a>
+        <a href="#timeline">时间线</a>
+        <a href="#live">GitHub 动态</a>
+      </nav>
+
+      <button class="top-copy" type="button" data-open-prompt>
+        <span>给 AI 的提示词</span><i aria-hidden="true">↗</i>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开目录">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="hero wrap">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="kicker-dot" aria-hidden="true"></span>公开协作档案 <span class="kicker-slash" aria-hidden="true">/</span> FOR AI &amp; HUMANS</p>
+        <h1 id="hero-title">让下一个 AI，<br><em>不必从零</em>认识我。</h1>
+        <p class="hero-lede" id="hero-lede">—</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#read"><span>30 秒读懂我</span><span class="btn-arrow" aria-hidden="true">↓</span></a>
+          <button class="btn btn-ghost" type="button" data-open-prompt><span>复制给 AI 的启动提示词</span><span class="btn-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <div class="hero-meta" aria-label="档案信息">
+          <span class="meta-item"><span class="meta-label">更新</span><time id="hero-updated">—</time></span>
+          <span class="meta-item"><span class="meta-label">语言</span><span id="hero-language">简体中文</span></span>
+          <a class="meta-item meta-link" href="https://github.com/1zhixiaoxiaoliang" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="folder">
+          <div class="folder-tab"><span>档案</span><span class="folder-tab-no">001</span></div>
+          <div class="folder-stack">
+            <div class="folder-paper paper-back"></div>
+            <div class="folder-paper paper-mid"></div>
+            <article class="folder-paper paper-front">
+              <div class="paper-head"><span>PERSONAL FILE</span><span class="paper-no">No. 001</span></div>
+              <p class="paper-label">公开协作档案 · OPEN</p>
+              <h2 id="folder-title">—</h2>
+              <p class="paper-subtitle" id="folder-subtitle"></p>
+              <p class="paper-name" id="folder-name">—</p>
+              <div class="paper-tags" id="folder-tags"></div>
+              <div class="paper-stamp">公开<br><span>OPEN</span></div>
+              <div class="paper-stats">
+                <div><strong id="stat-habits">—</strong><span>创作习惯</span></div>
+                <div><strong id="stat-style">—</strong><span>做事风格</span></div>
+                <div><strong id="stat-projects">—</strong><span>项目</span></div>
+              </div>
+              <p class="paper-foot">READ ME BEFORE WE START</p>
+            </article>
+          </div>
+          <div class="folder-live">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="folder-live-text">读取 GitHub 动态…</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll wrap" aria-hidden="true"><span>往下读</span><i></i></div>
+  </header>
+
+  <noscript>
+    <div class="wrap noscript-note">网页需要 JavaScript 才能渲染完整内容。你也可以直接阅读 <a href="AI_PROFILE.md">AI_PROFILE.md</a> 或 <a href="profile.json">profile.json</a>。</div>
+  </noscript>
+
+  <main id="main">
+    <!-- 01 · 先读 -->
+    <section class="section section-intro" id="read" aria-labelledby="read-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 / 先读这几句</p>
+            <h2 id="read-title">如果只给你 30 秒。</h2>
+          </div>
+          <p class="section-side">写给下一个 AI 协作者，也写给未来的自己。先看结论，再往下翻。</p>
+        </div>
+
+        <div class="read-grid">
+          <aside class="quote-card reveal" aria-label="协作第一条">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p id="hero-tagline">—</p>
+            <footer><span></span>协作第一条</footer>
+          </aside>
+          <ol class="quick-list reveal" id="quick-read" aria-label="三十秒速读"></ol>
+        </div>
+
+        <div class="focus-block">
+          <div class="subhead reveal">
+            <h3>此刻的重心</h3>
+            <p>现在真正推进的事，和下一步最小动作。</p>
+          </div>
+          <div class="focus-list" id="focus-list"></div>
+        </div>
+
+        <div class="talk-block reveal">
+          <div class="talk-head">
+            <p class="eyebrow">COMMUNICATION</p>
+            <h3>怎么和我沟通，<br>最省时间。</h3>
+          </div>
+          <ol class="talk-list" id="communication-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · 创作习惯（纸面） -->
+    <section class="section band-paper" id="habits" aria-labelledby="habits-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 / 创作习惯</p>
+            <h2 id="habits-title">先看一小块，<br>再决定走向。</h2>
+          </div>
+          <p class="section-side" id="habits-side">六条从真实协作里长出来的习惯。知道它们，你就知道该怎么给方案、怎么交付。</p>
+        </div>
+        <div class="habit-grid" id="habit-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03 · 做事风格 -->
+    <section class="section section-work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 / 做事风格</p>
+            <h2 id="work-title">说得少，做得准，<br>验证过才算数。</h2>
+          </div>
+          <p class="section-side">这些是协作时反复出现的工作方式。把它们当成默认设置，能少走很多弯路。</p>
+        </div>
+
+        <div class="work-grid">
+          <div class="work-main reveal">
+            <h3 class="panel-title"><span>做事的方式</span><small>WORKING STYLE</small></h3>
+            <div class="style-list" id="style-list"></div>
+          </div>
+
+          <aside class="protocol-card reveal" aria-labelledby="protocol-title">
+            <p class="card-kicker">START HERE · 启动清单</p>
+            <h3 id="protocol-title">开始协作前，<br>先对齐这几件事。</h3>
+            <ol class="protocol-list" id="protocol-list"></ol>
+            <p class="protocol-foot">目标 + 硬约束 → 最小下一步 → 可验收结果</p>
+          </aside>
+        </div>
+
+        <div class="redline reveal">
+          <div class="redline-head">
+            <p class="eyebrow">RED LINES</p>
+            <h3>红线：<br>不要这样做。</h3>
+            <p>踩到这些，比“做得慢一点”更糟。</p>
+          </div>
+          <ul class="avoid-list" id="avoid-list"></ul>
+        </div>
+
+        <div class="principles reveal">
+          <div class="principles-head">
+            <h3 id="principles-title">做游戏时反复回到的判断</h3>
+            <p id="principles-note"></p>
+          </div>
+          <ul class="principles-list" id="principles-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · 项目 -->
+    <section class="section section-projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 / 做过的事，和正在做的事</p>
+            <h2 id="projects-title">把想法做成<br>能打开的东西。</h2>
+          </div>
+          <p class="section-side">从已上线的 2D 游戏，到仍在素体阶段的 3D 新作。哪些已经能玩、哪些还只是规划，分得很清楚。</p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <div class="project-more" id="project-more"></div>
+        <p class="projects-foot reveal"><span>更多公开代码与提交记录</span><a href="https://github.com/1zhixiaoxiaoliang" target="_blank" rel="noopener noreferrer">在 GitHub 上看 <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- 05 · 时间线（纸面） -->
+    <section class="section band-paper" id="timeline" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">05 / 做过的事</p>
+            <h2 id="timeline-title">一条还在往前走的<br>时间线。</h2>
+          </div>
+          <p class="section-side">新事在上。已上线、进行中、规划中、暂缓的都在这里，不把计划混成已完成的成绩。</p>
+        </div>
+        <div class="timeline-controls reveal" id="timeline-controls" role="group" aria-label="按状态筛选时间线"></div>
+        <div class="timeline-wrap">
+          <ol class="timeline" id="timeline-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · GitHub 实时动态 -->
+    <section class="section section-live" id="live" aria-labelledby="live-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">06 / GitHub 动态</p>
+            <h2 id="live-title">最近，我在公开地<br>做什么。</h2>
+          </div>
+          <p class="section-side">打开页面时直接读取 GitHub 公开事件。失败或被限流时，自动退回到每小时同步一次的档案快照，并如实标出来源。</p>
+        </div>
+
+        <div class="live-layout">
+          <aside class="live-id-card reveal" aria-label="GitHub 公开资料">
+            <div class="live-id-top">
+              <div class="live-avatar" id="live-avatar" aria-hidden="true">1Z</div>
+              <div>
+                <p class="live-handle" id="live-handle">—</p>
+                <p class="live-sub">PUBLIC GITHUB · 公开资料</p>
+              </div>
+            </div>
+            <div class="live-state-row">
+              <span class="live-state" id="live-state" data-state="loading"><i aria-hidden="true"></i><span id="live-state-label">读取中</span></span>
+              <span class="live-state-detail" id="live-state-detail">正在请求公开事件…</span>
+            </div>
+            <div class="live-stats">
+              <div><strong id="live-repos-count">—</strong><span>公开仓库</span></div>
+              <div><strong id="live-followers-count">—</strong><span>关注者</span></div>
+              <div><strong id="live-events-count">—</strong><span>展示动态</span></div>
+            </div>
+            <div class="live-actions">
+              <button class="refresh-btn" id="refresh-live" type="button"><span class="refresh-icon" aria-hidden="true">↻</span><span>刷新动态</span></button>
+              <a class="live-profile-link" href="https://github.com/1zhixiaoxiaoliang" target="_blank" rel="noopener noreferrer">访问 GitHub 主页 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="live-note">时间均为北京时间。GitHub 的公开事件可能有延迟，也不包含私有贡献；这里的“实时”仅指网页打开时向 GitHub 公开 API 发起请求。</p>
+            <p class="live-fetched" id="live-fetched"></p>
+          </aside>
+
+          <div class="live-feed-wrap reveal">
+            <div class="feed-head">
+              <h3>公开动态</h3>
+              <span class="feed-source" id="feed-source">PUBLIC EVENTS</span>
+            </div>
+            <ol class="live-feed" id="live-feed" aria-live="polite" aria-busy="true">
+              <li class="live-skeleton" aria-hidden="true"></li>
+              <li class="live-skeleton" aria-hidden="true"></li>
+              <li class="live-skeleton short" aria-hidden="true"></li>
+            </ol>
+            <p class="feed-foot">想了解整体？<a href="AI_PROFILE.md">阅读 AI 速读版</a> 或 <a href="profile.json">获取 profile.json</a>。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 附页 · 未定、来源与维护 -->
+    <section class="section section-colophon" id="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">附页 / 还没定的事与出处</p>
+            <h2 id="notes-title">保持诚实，<br>也保持可更新。</h2>
+          </div>
+          <p class="section-side">这份档案会继续补充。没确认的、还在变的，就明确写“未定”，而不是替它下结论。</p>
+        </div>
+
+        <div class="colophon-grid">
+          <div class="open-card reveal">
+            <p class="card-kicker">STILL OPEN · 未定</p>
+            <h3>还没确定的事</h3>
+            <ul class="question-list" id="open-questions"></ul>
+            <div class="open-note">
+              <span class="open-note-seal" aria-hidden="true">注</span>
+              <p id="scope-note">—</p>
+            </div>
+          </div>
+
+          <div class="colophon-side">
+            <div class="colophon-block reveal">
+              <h3>来源与依据</h3>
+              <ul class="sources-list" id="sources-list"></ul>
+            </div>
+            <div class="maintenance-card reveal">
+              <p class="card-kicker">HOW IT STAYS FRESH</p>
+              <h3>这份档案怎么更新</h3>
+              <p id="maintenance-auto">—</p>
+              <p id="maintenance-manual">—</p>
+              <ul id="maintenance-rules"></ul>
+              <div class="maintenance-links">
+                <a href="AGENTS.md">维护说明 AGENTS.md <span aria-hidden="true">↗</span></a>
+                <a href="llms.txt">llms.txt <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <span class="brand-seal" aria-hidden="true">档</span>
+          <div>
+            <p class="footer-title">下一个 AI，不必从零认识我。</p>
+            <p class="footer-sub">公开 AI 个人档案 · 事实、习惯与进度都在 <code>profile.json</code> 里。</p>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="给 AI 与人的入口">
+          <a href="AI_PROFILE.md">AI 速读版 <span aria-hidden="true">↗</span></a>
+          <a href="profile.json">profile.json <span aria-hidden="true">↗</span></a>
+          <a href="llms.txt">llms.txt <span aria-hidden="true">↗</span></a>
+          <a href="AGENTS.md">维护说明 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2027</span> 1zhixiaoxiaoliang</span>
+        <span>无外部字体 · 无第三方脚本 · 可直接给 AI 阅读</span>
+        <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="prompt-dialog" id="prompt-dialog" aria-labelledby="prompt-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭提示词窗口">×</button>
+      <p class="eyebrow">STARTER PROMPT · 给 AI 的启动提示词</p>
+      <h2 id="prompt-title">把这段话放在最前面。</h2>
+      <p class="dialog-desc">复制后发给任何 AI。它会先读这份公开档案，再按其中的偏好与红线开始协作；如果和你当前的要求冲突，以你的最新要求为准。</p>
+      <pre id="prompt-text" tabindex="0">—</pre>
+      <div class="dialog-actions">
+        <button class="btn btn-vermilion" id="copy-prompt-confirm" type="button"><span>复制提示词</span><span class="btn-arrow" aria-hidden="true">⧉</span></button>
+        <button class="btn btn-quiet" id="copy-prompt-close" type="button">先不复制，关闭</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <p class="dialog-foot">链接来自这份档案的 <code>profile.json</code>，更新后会跟着变化。</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

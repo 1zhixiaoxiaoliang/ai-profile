@@ -1,0 +1,21 @@
+# 1zhixiaoxiaoliang · AI Profile
+
+> 先做一小块，看见效果，再决定下一步。 做游戏，也在长期练习怎么和 AI 一起把事情做成。偏爱直接、可验证的迭代；喜欢让玩家自己发现世界，而不是被任务列表牵着走。
+> 给 AI 协作者的公开档案：先读 AI_PROFILE.md；需要结构化数据时读 profile.json。最新用户要求优先于本档案。
+
+## Core
+- [AI_PROFILE.md](https://1zhixiaoxiaoliang.github.io/ai-profile/AI_PROFILE.md): 中文速读版；沟通方式、创作习惯、做事风格、红线、当前重点、时间线。
+- [profile.json](https://raw.githubusercontent.com/1zhixiaoxiaoliang/ai-profile/main/profile.json): 机器可读的完整档案（schema 1.0）。
+- [profile.schema.json](https://1zhixiaoxiaoliang.github.io/ai-profile/profile.schema.json): JSON Schema，说明字段与状态值。
+- [AGENTS.md](https://1zhixiaoxiaoliang.github.io/ai-profile/AGENTS.md): 给维护档案的 AI 的规则和更新步骤。
+
+## Optional
+- [网页版](https://1zhixiaoxiaoliang.github.io/ai-profile/): 可视化档案、复制给 AI 的启动提示词、实时 GitHub 动态。
+- [llms.txt](https://1zhixiaoxiaoliang.github.io/ai-profile/llms.txt): 本索引。
+- [GitHub 仓库](https://github.com/1zhixiaoxiaoliang/ai-profile): issues / pull requests / 历史记录。
+- [墨刃在线试玩](https://1zhixiaoxiaoliang.github.io/moran/): 当前公开可玩项目。
+
+## Freshness
+- 内容最后更新：2027-01-01T09:46:42Z
+- 公开 GitHub 动态：GitHub Actions 每小时同步；网页实时读取 GitHub public events。
+- README / AI_PROFILE.md / index.html are generated from profile.json.

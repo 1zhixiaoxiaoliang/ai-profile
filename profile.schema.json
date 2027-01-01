@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://1zhixiaoxiaoliang.github.io/ai-profile/profile.schema.json",
+  "title": "1zhixiaoxiaoliang AI Profile",
+  "description": "Machine-readable schema for profile.json. Chinese text is primary; fields are intentionally simple so any AI or tool can read the profile.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "updated_at",
+    "identity",
+    "links",
+    "status_labels",
+    "quick_read",
+    "communication",
+    "creative_habits",
+    "working_style",
+    "creative_principles",
+    "collaboration_protocol",
+    "avoid",
+    "projects",
+    "current_focus",
+    "timeline",
+    "open_questions",
+    "sources",
+    "maintenance"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "identity": {
+      "type": "object",
+      "required": ["handle", "display_name", "title", "tagline", "summary", "primary_language", "keywords", "public_github", "scope_note"],
+      "properties": {
+        "handle": { "type": "string" },
+        "display_name": { "type": "string" },
+        "title": { "type": "string" },
+        "tagline": { "type": "string" },
+        "summary": { "type": "string" },
+        "primary_language": { "type": "string" },
+        "keywords": { "$ref": "#/$defs/stringArray" },
+        "public_github": { "type": "string", "format": "uri" },
+        "scope_note": { "type": "string" }
+      }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "format": "uri" }
+    },
+    "status_labels": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "quick_read": { "$ref": "#/$defs/stringArray" },
+    "communication": { "$ref": "#/$defs/stringArray" },
+    "creative_habits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "summary", "how_to_apply", "keywords"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "how_to_apply": { "type": "string" },
+          "keywords": { "$ref": "#/$defs/stringArray" }
+        }
+      }
+    },
+    "working_style": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "summary"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "creative_principles": {
+      "type": "object",
+      "required": ["title", "note", "items"],
+      "properties": {
+        "title": { "type": "string" },
+        "note": { "type": "string" },
+        "items": { "$ref": "#/$defs/stringArray" }
+      }
+    },
+    "collaboration_protocol": { "$ref": "#/$defs/stringArray" },
+    "avoid": { "$ref": "#/$defs/stringArray" },
+    "projects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "status", "featured", "period", "summary", "highlights", "tech", "links", "notes"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "kind": { "type": "string" },
+          "status": { "enum": ["live", "active", "maintained", "paused", "archived"] },
+          "featured": { "type": "boolean" },
+          "period": { "type": "string" },
+          "summary": { "type": "string" },
+          "highlights": { "$ref": "#/$defs/stringArray" },
+          "tech": { "$ref": "#/$defs/stringArray" },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label", "url"],
+              "properties": {
+                "label": { "type": "string" },
+                "url": { "type": "string", "format": "uri" },
+                "primary": { "type": "boolean" }
+              }
+            }
+          },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "current_focus": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["project_id", "title", "summary", "next_step", "updated"],
+        "properties": {
+          "project_id": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "next_step": { "type": "string" },
+          "updated": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "title", "summary", "status", "project_ids", "tags", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "date": { "type": "string", "format": "date" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "status": { "enum": ["done", "ongoing", "planned", "paused", "archived"] },
+          "project_ids": { "$ref": "#/$defs/stringArray" },
+          "tags": { "$ref": "#/$defs/stringArray" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "open_questions": { "$ref": "#/$defs/stringArray" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "note"],
+        "properties": {
+          "label": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "maintenance": {
+      "type": "object",
+      "required": ["source_of_truth", "manual_update", "auto_sync", "rules"],
+      "properties": {
+        "source_of_truth": { "type": "string" },
+        "manual_update": { "type": "string" },
+        "auto_sync": { "type": "string" },
+        "rules": { "$ref": "#/$defs/stringArray" }
+      }
+    }
+  },
+  "$defs": {
+    "stringArray": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

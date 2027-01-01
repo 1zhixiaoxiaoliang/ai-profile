@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>1zhixiaoxiaoliang · AI 个人档案</title>
+  <meta name="description" content="1zhixiaoxiaoliang 的公开 AI 个人档案：创作习惯、做事风格、项目与时间线。先做一小块，看见效果，再决定下一步。">
+  <meta name="theme-color" content="#0b1411">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="1zhixiaoxiaoliang">
+  <link rel="canonical" href="https://1zhixiaoxiaoliang.github.io/ai-profile/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b9472b'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23f5ead7'%3E档%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="text/markdown" href="AI_PROFILE.md" title="AI 速读版">
+  <link rel="alternate" type="application/json" href="profile.json" title="结构化档案">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/json" id="profile-data">__PROFILE_DATA__</script>
+  <script type="application/json" id="github-snapshot">__GITHUB_SNAPSHOT__</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="topbar-shell" id="topbar-shell">
+    <div class="topbar wrap">
+      <a class="brand" href="#top" aria-label="AI 个人档案，回到顶部">
+        <span class="brand-seal" aria-hidden="true">档</span>
+        <span class="brand-text">
+          <b>AI 个人档案</b>
+          <small>1zhixiaoxiaoliang</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="档案目录">
+        <a href="#read">先读</a>
+        <a href="#habits">创作习惯</a>
+        <a href="#work">做事风格</a>
+        <a href="#projects">做过的事</a>
+        <a href="#timeline">时间线</a>
+        <a href="#live">GitHub 动态</a>
+      </nav>
+
+      <button class="top-copy" type="button" data-open-prompt>
+        <span>给 AI 的提示词</span><i aria-hidden="true">↗</i>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="打开目录">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="hero wrap">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="kicker-dot" aria-hidden="true"></span>公开协作档案 <span class="kicker-slash" aria-hidden="true">/</span> FOR AI &amp; HUMANS</p>
+        <h1 id="hero-title">让下一个 AI，<br><em>不必从零</em>认识我。</h1>
+        <p class="hero-lede" id="hero-lede">—</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#read"><span>30 秒读懂我</span><span class="btn-arrow" aria-hidden="true">↓</span></a>
+          <button class="btn btn-ghost" type="button" data-open-prompt><span>复制给 AI 的启动提示词</span><span class="btn-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <div class="hero-meta" aria-label="档案信息">
+          <span class="meta-item"><span class="meta-label">更新</span><time id="hero-updated">—</time></span>
+          <span class="meta-item"><span class="meta-label">语言</span><span id="hero-language">简体中文</span></span>
+          <a class="meta-item meta-link" href="https://github.com/1zhixiaoxiaoliang" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="folder">
+          <div class="folder-tab"><span>档案</span><span class="folder-tab-no">001</span></div>
+          <div class="folder-stack">
+            <div class="folder-paper paper-back"></div>
+            <div class="folder-paper paper-mid"></div>
+            <article class="folder-paper paper-front">
+              <div class="paper-head"><span>PERSONAL FILE</span><span class="paper-no">No. 001</span></div>
+              <p class="paper-label">公开协作档案 · OPEN</p>
+              <h2 id="folder-title">—</h2>
+              <p class="paper-subtitle" id="folder-subtitle"></p>
+              <p class="paper-name" id="folder-name">—</p>
+              <div class="paper-tags" id="folder-tags"></div>
+              <div class="paper-stamp">公开<br><span>OPEN</span></div>
+              <div class="paper-stats">
+                <div><strong id="stat-habits">—</strong><span>创作习惯</span></div>
+                <div><strong id="stat-style">—</strong><span>做事风格</span></div>
+                <div><strong id="stat-projects">—</strong><span>项目</span></div>
+              </div>
+              <p class="paper-foot">READ ME BEFORE WE START</p>
+            </article>
+          </div>
+          <div class="folder-live">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="folder-live-text">读取 GitHub 动态…</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll wrap" aria-hidden="true"><span>往下读</span><i></i></div>
+  </header>
+
+  <noscript>
+    <div class="wrap noscript-note">网页需要 JavaScript 才能渲染完整内容。你也可以直接阅读 <a href="AI_PROFILE.md">AI_PROFILE.md</a> 或 <a href="profile.json">profile.json</a>。</div>
+  </noscript>
+
+  <main id="main">
+    <!-- 01 · 先读 -->
+    <section class="section section-intro" id="read" aria-labelledby="read-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 / 先读这几句</p>
+            <h2 id="read-title">如果只给你 30 秒。</h2>
+          </div>
+          <p class="section-side">写给下一个 AI 协作者，也写给未来的自己。先看结论，再往下翻。</p>
+        </div>
+
+        <div class="read-grid">
+          <aside class="quote-card reveal" aria-label="协作第一条">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p id="hero-tagline">—</p>
+            <footer><span></span>协作第一条</footer>
+          </aside>
+          <ol class="quick-list reveal" id="quick-read" aria-label="三十秒速读"></ol>
+        </div>
+
+        <div class="focus-block">
+          <div class="subhead reveal">
+            <h3>此刻的重心</h3>
+            <p>现在真正推进的事，和下一步最小动作。</p>
+          </div>
+          <div class="focus-list" id="focus-list"></div>
+        </div>
+
+        <div class="talk-block reveal">
+          <div class="talk-head">
+            <p class="eyebrow">COMMUNICATION</p>
+            <h3>怎么和我沟通，<br>最省时间。</h3>
+          </div>
+          <ol class="talk-list" id="communication-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · 创作习惯（纸面） -->
+    <section class="section band-paper" id="habits" aria-labelledby="habits-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 / 创作习惯</p>
+            <h2 id="habits-title">先看一小块，<br>再决定走向。</h2>
+          </div>
+          <p class="section-side" id="habits-side">六条从真实协作里长出来的习惯。知道它们，你就知道该怎么给方案、怎么交付。</p>
+        </div>
+        <div class="habit-grid" id="habit-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03 · 做事风格 -->
+    <section class="section section-work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 / 做事风格</p>
+            <h2 id="work-title">说得少，做得准，<br>验证过才算数。</h2>
+          </div>
+          <p class="section-side">这些是协作时反复出现的工作方式。把它们当成默认设置，能少走很多弯路。</p>
+        </div>
+
+        <div class="work-grid">
+          <div class="work-main reveal">
+            <h3 class="panel-title"><span>做事的方式</span><small>WORKING STYLE</small></h3>
+            <div class="style-list" id="style-list"></div>
+          </div>
+
+          <aside class="protocol-card reveal" aria-labelledby="protocol-title">
+            <p class="card-kicker">START HERE · 启动清单</p>
+            <h3 id="protocol-title">开始协作前，<br>先对齐这几件事。</h3>
+            <ol class="protocol-list" id="protocol-list"></ol>
+            <p class="protocol-foot">目标 + 硬约束 → 最小下一步 → 可验收结果</p>
+          </aside>
+        </div>
+
+        <div class="redline reveal">
+          <div class="redline-head">
+            <p class="eyebrow">RED LINES</p>
+            <h3>红线：<br>不要这样做。</h3>
+            <p>踩到这些，比“做得慢一点”更糟。</p>
+          </div>
+          <ul class="avoid-list" id="avoid-list"></ul>
+        </div>
+
+        <div class="principles reveal">
+          <div class="principles-head">
+            <h3 id="principles-title">做游戏时反复回到的判断</h3>
+            <p id="principles-note"></p>
+          </div>
+          <ul class="principles-list" id="principles-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · 项目 -->
+    <section class="section section-projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 / 做过的事，和正在做的事</p>
+            <h2 id="projects-title">把想法做成<br>能打开的东西。</h2>
+          </div>
+          <p class="section-side">从已上线的 2D 游戏，到仍在素体阶段的 3D 新作。哪些已经能玩、哪些还只是规划，分得很清楚。</p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <div class="project-more" id="project-more"></div>
+        <p class="projects-foot reveal"><span>更多公开代码与提交记录</span><a href="https://github.com/1zhixiaoxiaoliang" target="_blank" rel="noopener noreferrer">在 GitHub 上看 <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- 05 · 时间线（纸面） -->
+    <section class="section band-paper" id="timeline" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">05 / 做过的事</p>
+            <h2 id="timeline-title">一条还在往前走的<br>时间线。</h2>
+          </div>
+          <p class="section-side">新事在上。已上线、进行中、规划中、暂缓的都在这里，不把计划混成已完成的成绩。</p>
+        </div>
+        <div class="timeline-controls reveal" id="timeline-controls" role="group" aria-label="按状态筛选时间线"></div>
+        <div class="timeline-wrap">
+          <ol class="timeline" id="timeline-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · GitHub 实时动态 -->
+    <section class="section section-live" id="live" aria-labelledby="live-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">06 / GitHub 动态</p>
+            <h2 id="live-title">最近，我在公开地<br>做什么。</h2>
+          </div>
+          <p class="section-side">打开页面时直接读取 GitHub 公开事件。失败或被限流时，自动退回到每小时同步一次的档案快照，并如实标出来源。</p>
+        </div>
+
+        <div class="live-layout">
+          <aside class="live-id-card reveal" aria-label="GitHub 公开资料">
+            <div class="live-id-top">
+              <div class="live-avatar" id="live-avatar" aria-hidden="true">1Z</div>
+              <div>
+                <p class="live-handle" id="live-handle">—</p>
+                <p class="live-sub">PUBLIC GITHUB · 公开资料</p>
+              </div>
+            </div>
+            <div class="live-state-row">
+              <span class="live-state" id="live-state" data-state="loading"><i aria-hidden="true"></i><span id="live-state-label">读取中</span></span>
+              <span class="live-state-detail" id="live-state-detail">正在请求公开事件…</span>
+            </div>
+            <div class="live-stats">
+              <div><strong id="live-repos-count">—</strong><span>公开仓库</span></div>
+              <div><strong id="live-followers-count">—</strong><span>关注者</span></div>
+              <div><strong id="live-events-count">—</strong><span>展示动态</span></div>
+            </div>
+            <div class="live-actions">
+              <button class="refresh-btn" id="refresh-live" type="button"><span class="refresh-icon" aria-hidden="true">↻</span><span>刷新动态</span></button>
+              <a class="live-profile-link" href="https://github.com/1zhixiaoxiaoliang" target="_blank" rel="noopener noreferrer">访问 GitHub 主页 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="live-note">时间均为北京时间。GitHub 的公开事件可能有延迟，也不包含私有贡献；这里的“实时”仅指网页打开时向 GitHub 公开 API 发起请求。</p>
+            <p class="live-fetched" id="live-fetched"></p>
+          </aside>
+
+          <div class="live-feed-wrap reveal">
+            <div class="feed-head">
+              <h3>公开动态</h3>
+              <span class="feed-source" id="feed-source">PUBLIC EVENTS</span>
+            </div>
+            <ol class="live-feed" id="live-feed" aria-live="polite" aria-busy="true">
+              <li class="live-skeleton" aria-hidden="true"></li>
+              <li class="live-skeleton" aria-hidden="true"></li>
+              <li class="live-skeleton short" aria-hidden="true"></li>
+            </ol>
+            <p class="feed-foot">想了解整体？<a href="AI_PROFILE.md">阅读 AI 速读版</a> 或 <a href="profile.json">获取 profile.json</a>。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 附页 · 未定、来源与维护 -->
+    <section class="section section-colophon" id="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">附页 / 还没定的事与出处</p>
+            <h2 id="notes-title">保持诚实，<br>也保持可更新。</h2>
+          </div>
+          <p class="section-side">这份档案会继续补充。没确认的、还在变的，就明确写“未定”，而不是替它下结论。</p>
+        </div>
+
+        <div class="colophon-grid">
+          <div class="open-card reveal">
+            <p class="card-kicker">STILL OPEN · 未定</p>
+            <h3>还没确定的事</h3>
+            <ul class="question-list" id="open-questions"></ul>
+            <div class="open-note">
+              <span class="open-note-seal" aria-hidden="true">注</span>
+              <p id="scope-note">—</p>
+            </div>
+          </div>
+
+          <div class="colophon-side">
+            <div class="colophon-block reveal">
+              <h3>来源与依据</h3>
+              <ul class="sources-list" id="sources-list"></ul>
+            </div>
+            <div class="maintenance-card reveal">
+              <p class="card-kicker">HOW IT STAYS FRESH</p>
+              <h3>这份档案怎么更新</h3>
+              <p id="maintenance-auto">—</p>
+              <p id="maintenance-manual">—</p>
+              <ul id="maintenance-rules"></ul>
+              <div class="maintenance-links">
+                <a href="AGENTS.md">维护说明 AGENTS.md <span aria-hidden="true">↗</span></a>
+                <a href="llms.txt">llms.txt <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <span class="brand-seal" aria-hidden="true">档</span>
+          <div>
+            <p class="footer-title">下一个 AI，不必从零认识我。</p>
+            <p class="footer-sub">公开 AI 个人档案 · 事实、习惯与进度都在 <code>profile.json</code> 里。</p>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="给 AI 与人的入口">
+          <a href="AI_PROFILE.md">AI 速读版 <span aria-hidden="true">↗</span></a>
+          <a href="profile.json">profile.json <span aria-hidden="true">↗</span></a>
+          <a href="llms.txt">llms.txt <span aria-hidden="true">↗</span></a>
+          <a href="AGENTS.md">维护说明 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2027</span> 1zhixiaoxiaoliang</span>
+        <span>无外部字体 · 无第三方脚本 · 可直接给 AI 阅读</span>
+        <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="prompt-dialog" id="prompt-dialog" aria-labelledby="prompt-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭提示词窗口">×</button>
+      <p class="eyebrow">STARTER PROMPT · 给 AI 的启动提示词</p>
+      <h2 id="prompt-title">把这段话放在最前面。</h2>
+      <p class="dialog-desc">复制后发给任何 AI。它会先读这份公开档案，再按其中的偏好与红线开始协作；如果和你当前的要求冲突，以你的最新要求为准。</p>
+      <pre id="prompt-text" tabindex="0">—</pre>
+      <div class="dialog-actions">
+        <button class="btn btn-vermilion" id="copy-prompt-confirm" type="button"><span>复制提示词</span><span class="btn-arrow" aria-hidden="true">⧉</span></button>
+        <button class="btn btn-quiet" id="copy-prompt-close" type="button">先不复制，关闭</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <p class="dialog-foot">链接来自这份档案的 <code>profile.json</code>，更新后会跟着变化。</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

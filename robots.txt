@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# AI-readable profile: AI_PROFILE.md, profile.json, llms.txt
+Sitemap: https://1zhixiaoxiaoliang.github.io/ai-profile/sitemap.xml
